@@ -1,0 +1,12 @@
+.root { -fx-font-family: "Segoe UI"; -fx-font-size: 14px; -fx-background-color: #f5eee5; }
+.header { -fx-background-color: #432719; -fx-text-fill: #fff3e4; -fx-font-size: 22px; -fx-font-weight: bold; -fx-padding: 18px; -fx-background-radius: 10px; }
+.page-title { -fx-text-fill: #4a2b1d; -fx-font-size: 24px; -fx-font-weight: bold; }
+.tab-pane .tab-header-area .tab { -fx-background-color: #e4d3c1; -fx-padding: 9px 16px; }
+.tab-pane .tab:selected { -fx-background-color: #75452d; }
+.tab-pane .tab:selected .tab-label { -fx-text-fill: white; }
+.button.action { -fx-background-color: #75452d; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10px 16px; -fx-background-radius: 7px; }
+.button.action:hover { -fx-background-color: #95613f; }
+.table-view { -fx-background-color: white; -fx-border-color: #d7c3af; -fx-border-radius: 7px; }
+.table-view .column-header { -fx-background-color: #eadbcb; }
+.text-field, .combo-box, .date-picker, .spinner { -fx-background-radius: 6px; }
+.text-area { -fx-control-inner-background: #fffdf9; }
